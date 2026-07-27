@@ -42,7 +42,7 @@ export function Hero() {
             View Projects
           </a>
           <a
-            href="/Sarah-Fix-Resume.pdf"
+            href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/Sarah-Fix-Resume.pdf`}
             className="inline-flex items-center justify-center rounded-full border border-slate-300/80 dark:border-slate-700/80 bg-white/80 dark:bg-slate-900/80 px-5 py-2.5 text-sm font-medium text-slate-800 dark:text-slate-100 hover:border-sky-400 hover:text-sky-500 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-300 focus-visible:ring-offset-2 focus-visible:ring-offset-background-light dark:focus-visible:ring-offset-background"
           >
             Download Resume

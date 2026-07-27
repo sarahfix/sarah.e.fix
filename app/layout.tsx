@@ -14,12 +14,12 @@ export const metadata: Metadata = {
   title: "Sarah Fix | Narrative Portfolio",
   description:
     "Narrative-style interactive cover letter for Sarah Fix, Computer Science student at Georgia Tech focused on machine learning, systems, and practical problem-solving.",
-  metadataBase: new URL("https://example.com"),
+  metadataBase: new URL("https://sarahfix.github.io/sarah.e.fix"),
   openGraph: {
     title: "Sarah Fix | Narrative Portfolio",
     description:
       "Narrative-style interactive cover letter for Sarah Fix, Computer Science student at Georgia Tech.",
-    url: "https://example.com",
+    url: "https://sarahfix.github.io/sarah.e.fix",
     siteName: "Sarah Fix Portfolio",
   },
 };
