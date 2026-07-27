@@ -1,0 +1,67 @@
+"use client";
+
+import { motion } from "framer-motion";
+
+const links = [
+  {
+    label: "GitHub",
+    href: "https://github.com/sarahfix",
+  },
+  {
+    label: "LinkedIn",
+    href: "https://linkedin.com/in/sarah-fix-1431b12b7",
+  },
+  {
+    label: "Email",
+    href: "mailto:sfix6@gatech.edu",
+  },
+  {
+    label: "Resume (PDF)",
+    href: "/Sarah-Fix-Resume.pdf",
+  },
+  {
+    label: "Literature Review",
+    href: "/Machine-Learning-in-Finance-Literature-Review.pdf",
+  },
+];
+
+export function Contact() {
+  return (
+    <section
+      id="contact"
+      aria-labelledby="contact-title"
+      className="section-container py-12 sm:py-16 md:py-20"
+    >
+      <div className="max-w-3xl space-y-6">
+        <div className="space-y-3">
+          <div className="divider" />
+          <h2
+            id="contact-title"
+            className="text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900 dark:text-slate-50"
+          >
+            Let&apos;s Connect
+          </h2>
+          <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
+            If you&apos;re building systems at the intersection of data,
+            learning, and real-world operations, I&apos;d love to chat.
+          </p>
+        </div>
+        <div className="flex flex-wrap gap-3">
+          {links.map((link) => (
+            <motion.a
+              key={link.label}
+              href={link.href}
+              target={link.href.startsWith("http") ? "_blank" : undefined}
+              rel={link.href.startsWith("http") ? "noreferrer" : undefined}
+              whileHover={{ y: -2 }}
+              className="inline-flex items-center rounded-full border border-slate-300/80 dark:border-slate-700/80 bg-white/80 dark:bg-slate-900/80 px-4 py-2 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200 hover:border-sky-400 hover:text-sky-500 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 focus-visible:ring-offset-background-light dark:focus-visible:ring-offset-background"
+            >
+              {link.label}
+            </motion.a>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+

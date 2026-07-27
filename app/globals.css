@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background-light text-foreground-light dark:bg-background dark:text-foreground antialiased;
+}
+
+main {
+  @apply min-h-screen;
+}
+
+.gradient-bg {
+  background-image: radial-gradient(circle at top left, rgba(56, 189, 248, 0.18), transparent 60%),
+    radial-gradient(circle at bottom right, rgba(129, 140, 248, 0.25), transparent 55%);
+}
+
+.section-container {
+  @apply max-w-5xl mx-auto px-6 sm:px-8 lg:px-10;
+}
+
+.divider {
+  @apply h-px w-20 bg-gradient-to-r from-sky-400/70 to-sky-300/0;
+}
+
