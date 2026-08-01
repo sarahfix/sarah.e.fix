@@ -23,6 +23,7 @@ const projects = [
       "Education Tech",
     ],
     demo: "https://www.popsign.org/",
+    demoLabel: "Visit project website",
   },
   {
     title: "X2 Consulting Company Website",
@@ -98,7 +99,7 @@ export function Projects() {
                     rel="noreferrer"
                     className="inline-flex items-center gap-1 rounded-full bg-sage-600 px-3.5 py-1.5 text-white hover:bg-sage-500 transition-colors"
                   >
-                    <span>Live demo</span>
+                    <span>{project.demoLabel ?? "Live demo"}</span>
                   </a>
                 )}
               </div>
