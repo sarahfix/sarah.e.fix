@@ -2,6 +2,9 @@
 
 import { motion } from "framer-motion";
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const litReviewHref = `${basePath}/Machine-Learning-and-AI-in-Financial-Market-Prediction-and-Trading.pdf`;
+
 export function Writing() {
   return (
     <section
@@ -31,24 +34,27 @@ export function Writing() {
           <div className="absolute inset-y-0 right-[-40%] w-1/2 bg-gradient-to-bl from-sky-300/30 to-indigo-500/40 opacity-60 blur-3xl pointer-events-none" />
           <div className="relative space-y-3">
             <p className="text-xs uppercase tracking-[0.2em] text-sky-500">
-              Literature Review
+              Literature Review · January 2026
             </p>
             <h3 className="text-xl font-semibold text-slate-900 dark:text-slate-50">
-              Machine Learning in Finance — Literature Review
+              Machine Learning and Artificial Intelligence in Financial Market
+              Prediction and Trading
             </h3>
             <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
-              A survey of recent work applying machine learning to financial
-              markets, with a focus on model interpretability, risk, and where
-              empirical performance meets practical constraints.
+              A survey of classical ML, deep learning, and reinforcement learning
+              approaches to market prediction and portfolio management—covering
+              evaluation pitfalls, economic realism, alternative data, and
+              emerging LLM and multi-modal methods.
             </p>
             <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
-              This piece distills key themes across academic and industry
-              research, from predictive modeling and portfolio construction to
-              the ethics of automation in high-stakes environments.
+              Themes include market microstructure signals, regime-aware
+              modeling, execution constraints, interpretability, and open
+              research gaps between academic performance and practical
+              deployment.
             </p>
             <div className="pt-3">
               <a
-                href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/Machine-Learning-in-Finance-Literature-Review.pdf`}
+                href={litReviewHref}
                 className="inline-flex items-center gap-1.5 rounded-full bg-slate-900 text-slate-50 px-4 py-2 text-xs sm:text-sm font-medium hover:bg-slate-800 dark:bg-slate-100 dark:text-slate-900 dark:hover:bg-slate-200 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 focus-visible:ring-offset-background-light dark:focus-visible:ring-offset-background"
               >
                 Read paper
@@ -60,4 +66,3 @@ export function Writing() {
     </section>
   );
 }
-

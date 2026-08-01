@@ -46,7 +46,7 @@ Place the following files in the `public` folder to fully enable all links:
 
 - `sarah-fix.jpg` — Professional headshot for the hero section.
 - `Sarah-Fix-Resume.pdf` — Resume PDF used by "Download Resume" and "Resume (PDF)" links.
-- `Machine-Learning-in-Finance-Literature-Review.pdf` — Featured paper for the Writing section.
+- `Machine-Learning-and-AI-in-Financial-Market-Prediction-and-Trading.pdf` — Featured literature review for the Writing section.
 
 ### Customization
 

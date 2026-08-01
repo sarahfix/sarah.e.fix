@@ -49,11 +49,12 @@ export function About() {
           of the projects I choose.
         </p>
         <p className="text-base sm:text-lg leading-relaxed text-slate-600 dark:text-slate-300">
-          Recently, I&apos;ve worked with language models, classification
-          systems, and data pipelines; projects that sit at the intersection of
-          machine learning and software engineering. Whether it&apos;s
-          automating complex product comparisons or building learning tools, I
-          like work that makes teams faster, more confident, and more informed.
+          Recently, I&apos;ve built Agentic AI and test-automation systems at
+          Accenture, LLM and NLP pipelines at Procure Analytics, and computer
+          vision evaluation tools for ASL learning. Whether it&apos;s
+          automating enterprise workflows or improving dataset quality for
+          accessibility tech, I like work that makes teams faster, more
+          confident, and more informed.
         </p>
         <p className="text-base sm:text-lg leading-relaxed text-slate-600 dark:text-slate-300">
           Long term, I&apos;m excited about building impactful technology

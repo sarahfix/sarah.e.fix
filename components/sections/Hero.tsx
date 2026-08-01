@@ -29,8 +29,9 @@ export function Hero() {
           Hi, I&apos;m <span className="text-sky-500">Sarah Fix</span>.
         </h1>
         <p className="text-lg sm:text-xl text-slate-600 dark:text-slate-300 max-w-xl">
-          Computer Science student at Georgia Tech focused on turning machine learning and
-          systems thinking into tools that solve real-world problems in accessibility and education.
+          Computer Science student at Georgia Tech and Tech Architecture Analyst
+          Intern at Accenture, focused on turning machine learning and systems
+          thinking into tools that solve real-world problems.
         </p>
         <p className="text-base text-slate-500 dark:text-slate-400 max-w-xl">
           I build systems that turn complex ideas into practical tools.

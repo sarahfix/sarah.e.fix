@@ -2,6 +2,8 @@
 
 import { motion } from "framer-motion";
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 const links = [
   {
     label: "GitHub",
@@ -17,11 +19,11 @@ const links = [
   },
   {
     label: "Resume (PDF)",
-    href: "/Sarah-Fix-Resume.pdf",
+    href: `${basePath}/Sarah-Fix-Resume.pdf`,
   },
   {
     label: "Literature Review",
-    href: "/Machine-Learning-in-Finance-Literature-Review.pdf",
+    href: `${basePath}/Machine-Learning-and-AI-in-Financial-Market-Prediction-and-Trading.pdf`,
   },
 ];
 
@@ -64,4 +66,3 @@ export function Contact() {
     </section>
   );
 }
-

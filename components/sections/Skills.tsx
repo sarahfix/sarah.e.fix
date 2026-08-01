@@ -10,23 +10,27 @@ const categories = [
   {
     title: "Technologies",
     items: [
-      "React",
-      "Next.js",
       "FastAPI",
       "Flask",
       "Node.js",
       "Docker",
       "Azure ML",
+      "Oracle AMS",
+      "Selenium",
+      "JavaFX",
     ],
   },
   {
-    title: "Machine Learning & Data",
+    title: "Machine Learning & AI",
     items: [
       "PyTorch",
       "scikit-learn",
       "LangChain",
       "Hugging Face Transformers",
-      "PowerBI",
+      "RAG",
+      "Claude Code",
+      "Pydantic",
+      "Ollama",
     ],
   },
   {
@@ -37,7 +41,9 @@ const categories = [
       "Systems",
       "Parallel Processing",
       "NLP",
+      "Agentic AI",
       "Agile/Scrum",
+      "Unit Testing",
     ],
   },
 ];

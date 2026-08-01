@@ -5,31 +5,31 @@ import { motion } from "framer-motion";
 const experiences = [
   {
     company: "Accenture",
-    role: "Incoming Summer Intern",
-    dates: "Summer 2026",
+    role: "Tech Architecture Analyst Intern",
+    dates: "June 2026 – Present",
     description:
-      "Joining to work on technology that transforms how businesses operate at scale, with a focus on learning from real-world systems and clients.",
+      "Building an Agentic AI solution for Oracle AMS processes for a hotel client—automating organization and analysis of environment, patch, refresh, and regression-testing data. Completed an AI-powered Oracle Retail and Finance test automation proof of concept with Python, Selenium, and Claude Code.",
   },
   {
     company: "Procure Analytics",
-    role: "Software Engineer Intern — CTO Office",
+    role: "Software Engineering Intern",
     dates: "May 2025 – August 2025",
     description:
-      "Developed LLM-powered and ML systems for product comparison, specification extraction, and packaging classification, improving benchmarking efficiency and data quality.",
+      "Built an Ollama LLM solution with LangChain and Pydantic to automate scoring of 300+ cross-SKU product comparisons (25% efficiency gain), fine-tuned GPT-Neo to extract product specs at 93% accuracy, and shipped an NLP multi-output packaging classifier at 98% precision/recall.",
   },
   {
     company: "Procure Analytics",
-    role: "Software Engineer Intern — COO Office",
+    role: "Software Intern",
     dates: "June 2024 – August 2024",
     description:
-      "Built a Flask-based prototype to simulate Salesforce data synchronization and visualize integration flows, accelerating UI design for the integration team.",
+      "Developed a Flask-based prototype to simulate Salesforce data synchronization and visualize integration flows, accelerating UI design for the integration team.",
   },
   {
-    company: "Leadership & Community",
-    role: "Mentor & Community Member",
-    dates: "2024 – Present",
+    company: "Georgia Tech",
+    role: "Excel Mentorship Program Mentor",
+    dates: "August 2024 – Present",
     description:
-      "Excel Mentorship Program mentor for students with I/DD, and member of the Women in STEM Living Learning Community at Georgia Tech.",
+      "Mentor for students with intellectual and developmental disabilities (I/DD), fostering academic and social inclusion through one-on-one support and advocacy. Also active in the Women in STEM Living Learning Community.",
   },
 ];
 
@@ -87,4 +87,3 @@ export function Experience() {
     </section>
   );
 }
-

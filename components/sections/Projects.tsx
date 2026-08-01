@@ -12,12 +12,17 @@ const projects = [
     demo: null,
   },
   {
-    title: "Inter-Rater Reliability Experimental Tool",
+    title: "ASL Learning Games VIP (Popsign.AI)",
     description:
-      "An interactive tool that analyzes inter-rater reliability (IRR) for sign language fingerspelling annotations using Cohen's Kappa. The analysis evaluates agreement among multiple reviewers who rated video clips of fingerspelling.",
-    technologies: ["", "scikit-learn", ""],
-    github: "#",
-    demo: null,
+      "Vertically Integrated Project (Aug 2025 – May 2026) on AI-driven ASL learning tools. Analyzed inter-rater reliability across 53,393 fingerspelling videos from 52 evaluators using Cohen's kappa, and benchmarked five pose estimation frameworks to improve fingertip localization for sign language recognition.",
+    technologies: [
+      "Computer Vision",
+      "scikit-learn",
+      "YOLOv8-Pose",
+      "MediaPipe",
+      "Education Tech",
+    ],
+    demo: "https://www.popsign.org/",
   },
   {
     title: "X2 Consulting Company Website",
@@ -25,13 +30,6 @@ const projects = [
       "A client-facing site for X2 Consulting that forms the digital foundation for customer acquisition and visibility.",
     technologies: ["FastAPI", "Node.js", "Docker", "Web Design"],
     demo: "https://x2.crasdmek.com",
-  },
-  {
-    title: "ASL Learning Games (Popsign.AI) Vertically Integrated Project",
-    description:
-      "Contributing to recognition, data, and machine learning components for AI-driven American Sign Language learning tools designed for deaf children and their families.",
-    technologies: ["React", "Machine Learning", "Education Tech"],
-    demo: "https://www.popsign.org/",
   },
 ];
 
