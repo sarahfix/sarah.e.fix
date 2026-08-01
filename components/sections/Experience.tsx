@@ -45,16 +45,16 @@ export function Experience() {
           <div className="divider" />
           <h2
             id="experience-title"
-            className="text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900 dark:text-slate-50"
+            className="text-2xl sm:text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50"
           >
             Experience
           </h2>
-          <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
+          <p className="text-sm sm:text-base text-neutral-600 dark:text-neutral-300">
             A quick timeline of work, learning, and the teams that have shaped
             how I build.
           </p>
         </div>
-        <ol className="relative border-l border-slate-200 dark:border-slate-800 ml-1 pl-6 space-y-8">
+        <ol className="relative border-l border-neutral-200 dark:border-neutral-800 ml-1 pl-6 space-y-8">
           {experiences.map((exp) => (
             <li key={exp.role + exp.company} className="relative">
               <motion.div
@@ -64,19 +64,19 @@ export function Experience() {
                 transition={{ duration: 0.4 }}
                 className="space-y-1"
               >
-                <span className="absolute -left-7 top-1.5 h-3.5 w-3.5 rounded-full border-2 border-sky-400 bg-background-light dark:bg-background" />
-                <p className="text-xs uppercase tracking-[0.18em] text-sky-500">
+                <span className="absolute -left-7 top-1.5 h-3.5 w-3.5 rounded-full border-2 border-sage-400 bg-background-light dark:bg-background" />
+                <p className="text-xs uppercase tracking-[0.18em] text-sage-500">
                   {exp.dates}
                 </p>
                 <div className="flex flex-wrap items-baseline gap-2">
-                  <h3 className="text-sm sm:text-base font-semibold text-slate-900 dark:text-slate-50">
+                  <h3 className="text-sm sm:text-base font-semibold text-neutral-900 dark:text-neutral-50">
                     {exp.role}
                   </h3>
-                  <span className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+                  <span className="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400">
                     • {exp.company}
                   </span>
                 </div>
-                <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
+                <p className="text-sm sm:text-base text-neutral-600 dark:text-neutral-300">
                   {exp.description}
                 </p>
               </motion.div>

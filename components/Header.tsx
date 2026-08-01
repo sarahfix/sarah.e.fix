@@ -39,15 +39,15 @@ export function Header() {
   };
 
   return (
-    <header className="fixed inset-x-0 top-0 z-40 bg-background-light/80 dark:bg-background/80 backdrop-blur border-b border-slate-200/40 dark:border-slate-800/60">
+    <header className="fixed inset-x-0 top-0 z-40 bg-background-light/80 dark:bg-background/80 backdrop-blur border-b border-neutral-200/40 dark:border-neutral-800/60">
       <div className="section-container flex items-center justify-between py-3">
         <div className="flex items-center gap-2">
-          <span className="h-7 w-7 rounded-full bg-gradient-to-tr from-sky-400 to-indigo-500 shadow-soft-lg" />
-          <span className="text-sm font-semibold tracking-wide uppercase text-slate-700 dark:text-slate-200">
+          <span className="h-7 w-7 rounded-full bg-gradient-to-tr from-sage-400 to-sage-600 shadow-soft-lg" />
+          <span className="text-sm font-semibold tracking-wide uppercase text-neutral-700 dark:text-neutral-200">
             Sarah Fix
           </span>
         </div>
-        <nav className="hidden md:flex items-center gap-6 text-sm text-slate-600 dark:text-slate-300">
+        <nav className="hidden md:flex items-center gap-6 text-sm text-neutral-600 dark:text-neutral-300">
           {sections.map((section) => (
             <button
               key={section.id}
@@ -56,7 +56,7 @@ export function Header() {
                   .getElementById(section.id)
                   ?.scrollIntoView({ behavior: "smooth" })
               }
-              className="hover:text-sky-500 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 focus-visible:ring-offset-background-light dark:focus-visible:ring-offset-background rounded-full px-1"
+              className="hover:text-sage-500 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sage-400 focus-visible:ring-offset-2 focus-visible:ring-offset-background-light dark:focus-visible:ring-offset-background rounded-full px-1"
             >
               {section.label}
             </button>
@@ -67,14 +67,14 @@ export function Header() {
             type="button"
             aria-label="Toggle dark mode"
             onClick={toggleTheme}
-            className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-slate-200/70 dark:border-slate-700/70 bg-white/70 dark:bg-slate-900/70 shadow-sm text-slate-700 dark:text-slate-200 hover:border-sky-400 hover:text-sky-400 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 focus-visible:ring-offset-background-light dark:focus-visible:ring-offset-background"
+            className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-neutral-200/70 dark:border-neutral-700/70 bg-white/70 dark:bg-neutral-900/70 shadow-sm text-neutral-700 dark:text-neutral-200 hover:border-sage-400 hover:text-sage-400 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sage-400 focus-visible:ring-offset-2 focus-visible:ring-offset-background-light dark:focus-visible:ring-offset-background"
           >
             {mounted && theme === "dark" ? "☾" : "☀"}
           </button>
         </div>
       </div>
       <motion.div
-        className="h-0.5 w-full bg-gradient-to-r from-sky-400 via-indigo-400 to-fuchsia-400 origin-left"
+        className="h-0.5 w-full bg-gradient-to-r from-sage-400 via-sage-500 to-neutral-500 origin-left"
         style={{ scaleX: scrollProgress }}
         aria-hidden="true"
       />

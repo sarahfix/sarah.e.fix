@@ -45,11 +45,11 @@ export function Projects() {
           <div className="divider" />
           <h2
             id="projects-title"
-            className="text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900 dark:text-slate-50"
+            className="text-2xl sm:text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50"
           >
             Selected Projects
           </h2>
-          <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
+          <p className="text-sm sm:text-base text-neutral-600 dark:text-neutral-300">
             A few systems and experiments that reflect how I think about data,
             learning, and product.
           </p>
@@ -60,20 +60,20 @@ export function Projects() {
               key={project.title}
               whileHover={{ y: -4, scale: 1.01 }}
               transition={{ type: "spring", stiffness: 260, damping: 20 }}
-              className="group relative flex flex-col rounded-2xl border border-slate-200/70 dark:border-slate-800/80 bg-white/80 dark:bg-slate-900/80 p-5 shadow-sm hover:shadow-soft-lg"
+              className="group relative flex flex-col rounded-2xl border border-neutral-200/70 dark:border-neutral-800/80 bg-white/80 dark:bg-neutral-900/80 p-5 shadow-sm hover:shadow-soft-lg"
             >
               <div className="flex-1 space-y-3">
-                <h3 className="text-lg font-semibold text-slate-900 dark:text-slate-50">
+                <h3 className="text-lg font-semibold text-neutral-900 dark:text-neutral-50">
                   {project.title}
                 </h3>
-                <p className="text-sm text-slate-600 dark:text-slate-300">
+                <p className="text-sm text-neutral-600 dark:text-neutral-300">
                   {project.description}
                 </p>
                 <ul className="flex flex-wrap gap-1.5 pt-1">
                   {project.technologies.map((tech) => (
                     <li
                       key={tech}
-                      className="rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:text-slate-200"
+                      className="rounded-full bg-neutral-100 dark:bg-neutral-800 px-2.5 py-1 text-[11px] font-medium text-neutral-700 dark:text-neutral-200"
                     >
                       {tech}
                     </li>
@@ -86,7 +86,7 @@ export function Projects() {
                     href={project.github}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-1 rounded-full border border-slate-300/80 dark:border-slate-700/80 px-3 py-1.5 text-slate-700 dark:text-slate-200 hover:border-sky-400 hover:text-sky-500 transition-colors"
+                    className="inline-flex items-center gap-1 rounded-full border border-neutral-300/80 dark:border-neutral-700/80 px-3 py-1.5 text-neutral-700 dark:text-neutral-200 hover:border-sage-400 hover:text-sage-500 transition-colors"
                   >
                     <span>GitHub</span>
                   </a>
@@ -96,7 +96,7 @@ export function Projects() {
                     href={project.demo}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-1 rounded-full bg-sky-500 px-3.5 py-1.5 text-white hover:bg-sky-400 transition-colors"
+                    className="inline-flex items-center gap-1 rounded-full bg-sage-600 px-3.5 py-1.5 text-white hover:bg-sage-500 transition-colors"
                   >
                     <span>Live demo</span>
                   </a>

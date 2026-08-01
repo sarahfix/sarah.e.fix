@@ -20,8 +20,29 @@ main {
 }
 
 .gradient-bg {
-  background-image: radial-gradient(circle at top left, rgba(56, 189, 248, 0.18), transparent 60%),
-    radial-gradient(circle at bottom right, rgba(129, 140, 248, 0.25), transparent 55%);
+  background-image: radial-gradient(
+      circle at top left,
+      rgba(143, 174, 139, 0.16),
+      transparent 58%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(61, 61, 61, 0.22),
+      transparent 55%
+    );
+}
+
+.dark .gradient-bg {
+  background-image: radial-gradient(
+      circle at top left,
+      rgba(143, 174, 139, 0.12),
+      transparent 58%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(42, 42, 42, 0.85),
+      transparent 55%
+    );
 }
 
 .section-container {
@@ -29,6 +50,5 @@ main {
 }
 
 .divider {
-  @apply h-px w-20 bg-gradient-to-r from-sky-400/70 to-sky-300/0;
+  @apply h-px w-20 bg-gradient-to-r from-sage-400/80 to-sage-300/0;
 }
-

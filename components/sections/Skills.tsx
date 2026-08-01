@@ -60,11 +60,11 @@ export function Skills() {
           <div className="divider" />
           <h2
             id="skills-title"
-            className="text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900 dark:text-slate-50"
+            className="text-2xl sm:text-3xl font-semibold tracking-tight text-neutral-900 dark:text-neutral-50"
           >
             Skills at a Glance
           </h2>
-          <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300">
+          <p className="text-sm sm:text-base text-neutral-600 dark:text-neutral-300">
             A snapshot of the tools and concepts I reach for most often.
           </p>
         </div>
@@ -76,16 +76,16 @@ export function Skills() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.4 }}
-              className="rounded-2xl border border-slate-200/70 dark:border-slate-800/80 bg-white/80 dark:bg-slate-900/80 p-5 shadow-sm"
+              className="rounded-2xl border border-neutral-200/70 dark:border-neutral-800/80 bg-white/80 dark:bg-neutral-900/80 p-5 shadow-sm"
             >
-              <h3 className="text-sm font-semibold text-slate-900 dark:text-slate-50 mb-3">
+              <h3 className="text-sm font-semibold text-neutral-900 dark:text-neutral-50 mb-3">
                 {cat.title}
               </h3>
               <div className="flex flex-wrap gap-1.5">
                 {cat.items.map((item) => (
                   <span
                     key={item}
-                    className="inline-flex items-center rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:text-slate-200"
+                    className="inline-flex items-center rounded-full bg-neutral-100 dark:bg-neutral-800 px-2.5 py-1 text-[11px] font-medium text-neutral-700 dark:text-neutral-200"
                   >
                     {item}
                   </span>
